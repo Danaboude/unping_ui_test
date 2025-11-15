@@ -1,0 +1,29 @@
+🚀 Unping Recruiting Task
+Hi there! 👋
+We're excited you're interested in joining our team! As part of our process, we'd like you
+to use our unping-ui, our open-source Flutter component library that powers our
+main application's UI.
+The Challenge: Browse github.com/Unping/unping-ui and build with unping-ui
+components a small desktop first flutter application that shows a registration form.
+When components you need are missing, feel free to contribute to unping-ui directly.
+Make sure to include those parts:
+● 🧪 Minimum 2 views - one for a classic user registration and one for the
+success page
+What We're Looking For
+● Quality over quantity
+● Flutter/Dart expertise
+Getting Started
+1. Explore the codebase
+2. Check our Widgetbook at widgetbook.unping-ui.com
+3. Review our design system in Figma
+4. Create your Repo
+AI-Powered Development Welcome! 🤖
+Feel free to use AI tools like GitHub Copilot. We care about the result and your
+problem-solving.
+When You're Done: Email us the link to your repository. We'll discuss it in our next
+conversation.
+We're looking for someone who thinks like an owner, cares about quality, and makes
+meaningful improvements.
+Ready to make your mark? We can't wait to see what you build! 🎉 When you like unping-ui
+feel free to start it on github :)
+P.S. No time pressure; take your time for great work.
